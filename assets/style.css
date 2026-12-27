@@ -11,7 +11,7 @@
   --desktop: #6867af;
   --menu: #bdbcff;
   --pick: #006fe6;
-  --star: #b06c00;
+  --star: #c27700;
   --shadow: 0 24px 48px rgba(30, 29, 60, .25);
 }
 @media (prefers-color-scheme: dark) {
