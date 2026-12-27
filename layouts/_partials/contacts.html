@@ -1,6 +1,5 @@
 {{- /* cspell:ignore jsonify */}}
-{{- /* A Contact menu with FakeKit's own people, in data/contacts.json. Without script it shows
-      one person from the page's own country. */}}
+{{- /* Without script it shows one person from the page's own country. */}}
 {{- $locale := index (dict "en" "en_US" "de" "de" "fr" "fr" "ja" "ja" "zh-hans" "zh-Hans") site.Language.Lang }}
 {{- $people := hugo.Data.contacts.people }}
 <div>

@@ -5,13 +5,11 @@ privacy = "Privacy Policy"
 language = "Language"
 badgeAlt = "Download on the Mac App Store"
 
-# The hero.
 heroTitle = "Fake text and data from your menu bar"
 heroLead = "Pick an item, then paste it anywhere."
 heroFine = "Free. No ads. Privacy respected. Needs macOS 15 or later."
 contactAlt = "The Little Faker menu with Contact open, showing one fake person’s name, job title, date of birth, addresses, 555 phone number, email and username, and a company"
 
-# The features.
 textTitle = "Reads like real writing"
 textText = "Words, sentences and paragraphs that read like real writing, in English, German, French, Japanese or Simplified Chinese. Or plain lorem ipsum."
 textMore = "Pick the language in Settings. It starts on your Mac’s."
@@ -22,7 +20,6 @@ contactPhones = "The phone numbers never ring a real person."
 contactTry = "Try it: click a row to copy it."
 copied = "Copied"
 
-# The Contact menu's rows, by the app's own names.
 name = "Name"
 company = "Company"
 jobTitle = "Job Title"

@@ -1,5 +1,3 @@
-// The Contact menu works as the app's does: every row is the same person, and copying a
-// row again brings someone new.
 const menu = document.querySelector('.menu');
 const people = Object.fromEntries(
   JSON.parse(document.querySelector('#people').textContent).map(({ locale, cards }) => [locale, cards]),

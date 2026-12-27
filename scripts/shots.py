@@ -1,10 +1,7 @@
 # cspell:ignore LANCZOS getbbox
-# Crops the home page's pictures from Little Faker's 1.2 App Store screenshots, and makes
-# og.jpg, for each of the site's languages from that language's shots. Each crop hugs the
-# menu or window. What is left around it is the wallpaper, one flat color that the page's
-# CSS matches (--desktop), so a picture has no edge. Lossless, or the color would shift.
-#
-#   mise run shots   # reads the shots from ~/Developer/LittleFaker, writes static/screenshots/
+# The source is LittleFaker's App Store screenshots. What is left around each crop is the
+# wallpaper, one flat color that has to equal --desktop, so a picture has no edge. Lossless,
+# or the color would shift.
 import io
 import pathlib
 import subprocess
