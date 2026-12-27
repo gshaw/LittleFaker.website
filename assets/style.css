@@ -75,7 +75,6 @@ h3 { font-size: 1.15rem; margin: 0 0 .3em; }
 
 .feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; padding-top: 96px; }
 .flip { grid-template-columns: 1fr 1.1fr; }
-.flip > .desktop { order: 2; }
 .feature p { max-width: 46ch; color: var(--soft); }
 .feature strong { color: var(--text); }
 .desktop { display: grid; place-items: center; padding: 28px; background: var(--desktop); border-radius: 22px; overflow: hidden; }
