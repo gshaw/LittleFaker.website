@@ -21,75 +21,13 @@
   <link rel="icon" sizes="any" href="/favicon.192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="/pico.min.css">
-  <style>
-    h1,
-    h2,
-    h3,
-    h4 {
-      margin-bottom: 0.2em
-    }
+  {{- if .IsHome }}
+  <meta name="theme-color" content="#6867af">
+  {{- else }}
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16151f" media="(prefers-color-scheme: dark)">
+  {{- end }}
 
-    /* The screenshot: the real screen, rounded. On a phone the left side, mostly empty
-       desktop, is cropped off, keeping the menus on the right. */
-    .shot {
-      margin: 0 0 var(--typography-spacing-vertical)
-    }
-
-    .shot img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 10px
-    }
-
-    @media (max-width: 576px) {
-      .shot img {
-        aspect-ratio: 5 / 6;
-        object-fit: cover;
-        object-position: right top
-      }
-    }
-
-    /* App Store review quotes under the tagline: small, no bullets. */
-    .reviews {
-      padding: 0;
-      font-size: .875em
-    }
-
-    .reviews li {
-      list-style: none;
-      margin-bottom: .25rem
-    }
-
-    /* The title, with the language menu at its right. */
-    .top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem
-    }
-
-    .languages {
-      margin: 0
-    }
-
-    .languages summary {
-      white-space: nowrap
-    }
-
-    .languages svg {
-      vertical-align: -3px;
-      margin-right: .25em
-    }
-
-    .languages ul {
-      width: max-content;
-      min-width: 100%
-    }
-
-    .languages ul li {
-      padding: .35rem 1rem
-    }
-  </style>
+  {{- /* The hash in the name ties a page to its own styles, so a cached older file can't break it. */}}
+  <link rel="stylesheet" href="{{ (resources.Get "style.css" | fingerprint).RelPermalink }}">
 </head>

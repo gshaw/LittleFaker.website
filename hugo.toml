@@ -11,6 +11,7 @@ defaultContentLanguage = "en"
 [params]
 description = "Fake text and data from your Mac's menu bar: lorem ipsum or real writing in five languages, and fake info for eight countries. Free. No ads. Privacy respected."
 icon = "/icon.png"
+appstore = "https://apps.apple.com/app/little-faker/id1609309817"
 ogimage = "/og.jpg"
 start_year = 2022
 [params.author]
@@ -19,7 +20,7 @@ email = "gerry_shaw@yahoo.com"
 url = "https://gshaw.ca"
 
 [markup.goldmark.renderer]
-unsafe = true    # raw HTML in Markdown: the movie, the screenshots, the App Store badge
+unsafe = true    # raw HTML in Markdown
 [markup.goldmark.extensions]
 linkify = false # bare URLs stay text
 

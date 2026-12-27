@@ -1,1 +1,61 @@
-{{ define "main" }}{{ .Content }}{{ end }}
+{{ define "main" }}
+<div class="hero">
+  <div class="wrap">
+    <div class="pitch">
+      <h1>{{ T "heroTitle" }}</h1>
+      <p class="lead">{{ T "heroLead" }}</p>
+      {{ partial "badge.html" . }}
+      <p class="small">{{ T "heroFine" }}</p>
+    </div>
+    {{ partial "shot.html" (dict "name" "contact") }}
+  </div>
+</div>
+<main>
+  <section class="wrap feature">
+    <div class="desktop corner">{{ partial "shot.html" (dict "name" "sentences" "lazy" true) }}</div>
+    <div>
+      <h2>{{ T "textTitle" }}</h2>
+      <p>{{ T "textText" }}</p>
+      <p>{{ T "textMore" }}</p>
+    </div>
+  </section>
+  <section class="wrap feature flip">
+    {{ partial "contacts.html" . }}
+  </section>
+  <section class="wrap feature">
+    <div class="desktop">{{ partial "shot.html" (dict "name" "settings" "lazy" true) }}</div>
+    <div>
+      <h2>{{ T "keysTitle" }}</h2>
+      <p>{{ T "keysText" }}</p>
+      <p>{{ T "keysMore" }}</p>
+    </div>
+  </section>
+  <section class="wrap reviews">
+    <h2>{{ T "reviewsTitle" }}</h2>
+    <div class="quotes">
+      {{- range .Params.reviews }}
+      <figure>
+        <span class="stars" role="img" aria-label="{{ T "reviewsStars" }}">★★★★★</span>
+        <blockquote><p>{{ .text }}</p></blockquote>
+        <figcaption>{{ .by }}</figcaption>
+      </figure>
+      {{- end }}
+    </div>
+  </section>
+  <section class="wrap points">
+    <div><h3>{{ T "numbersTitle" }}</h3><p>{{ T "numbersText" }}</p></div>
+    <div><h3>{{ T "optionTitle" }}</h3><p>{{ T "optionText" }}</p></div>
+    <div><h3>{{ T "shortcutsTitle" }}</h3><p>{{ T "shortcutsText" }}</p></div>
+    <div><h3>{{ T "privateTitle" }}</h3><p>{{ T "privateText" }} <a href="{{ "/privacy/" | relLangURL }}">{{ T "privateLink" }}</a></p></div>
+  </section>
+  <section class="price">
+    <div class="wrap">
+      <h2>{{ T "priceTitle" }}</h2>
+      <p class="lead">{{ T "priceText" }}</p>
+      {{ partial "badge.html" . }}
+    </div>
+  </section>
+</main>
+{{ $script := resources.Get "contacts.js" | fingerprint }}
+<script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}
