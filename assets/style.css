@@ -86,14 +86,14 @@ h3 { font-size: 1.15rem; margin: 0 0 .3em; }
 /* The app's Contact menu. */
 .contacts { min-height: 600px; position: relative; }
 .menu { width: min(100%, 330px); padding: 8px; background: var(--menu); border-radius: 16px; box-shadow: 0 0 0 1px rgba(30, 29, 60, .35), 0 12px 32px rgba(30, 29, 60, .35); }
-.menu button { position: relative; display: block; width: 100%; padding: 5px 12px; border: 0; border-radius: 8px; background: none; color: #1e1d2b; font: inherit; font-size: .95rem; line-height: 1.3; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.menu b { display: block; font-weight: 500; }
-.menu span { display: block; color: #4b4a70; font-size: .84rem; white-space: pre-line; overflow-wrap: anywhere; }
+.menu button { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; width: 100%; padding: 5px 12px; border: 0; border-radius: 8px; background: none; color: #1e1d2b; font: inherit; font-size: .95rem; line-height: 1.3; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.menu b { font-weight: 500; }
+.menu span { grid-column: 1 / -1; color: #4b4a70; font-size: .84rem; white-space: pre-line; overflow-wrap: anywhere; }
 .menu hr { margin: 6px 12px; border: 0; border-top: 1px solid rgba(30, 29, 60, .18); }
 .menu button:focus-visible { outline: 3px solid #1e1d2b; }
 .menu button[data-copied] { background: var(--pick); color: #fff; }
 .menu button[data-copied] span { color: #fff; }
-.menu button[data-copied]::after { content: attr(data-copied); position: absolute; right: 12px; top: 5px; font-weight: 600; }
+.menu button[data-copied]::after { content: attr(data-copied); grid-area: 1 / 2; font-weight: 600; }
 @media (hover: hover) {
   .menu button:hover { background: var(--pick); color: #fff; }
   .menu button:hover span { color: #fff; }
