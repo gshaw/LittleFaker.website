@@ -41,12 +41,13 @@ menu.addEventListener('click', async (event) => {
     show();
   }
   const text = people[locale][person][row.dataset.key];
+  copied.add(row);
   try {
     await navigator.clipboard.writeText(text);
   } catch {
+    copied.delete(row);
     return;
   }
-  copied.add(row);
   clear();
   row.dataset.copied = menu.dataset.copied;
   status.textContent = `${menu.dataset.copied}: ${text}`;
