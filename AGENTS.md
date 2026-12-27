@@ -74,7 +74,7 @@ SPF, DKIM, DMARC or `apple-domain` records.
 - `content/`: `_index.md`, `support.md`, `privacy.md`, `404.md`, each
   also as `<page>.de.md`, `.fr.md`, `.ja.md` and `.zh-hans.md`.
 - The look is a sibling of aedsim.com and tideturn.app: a hero in the app's own
-  color, features beside pictures, one thing to play with, reviews, points, a closing band.
+  color, features beside pictures, one thing to play with, points, reviews, a closing band.
   Here the hero is the purple desktop of the screenshots. `--desktop` in `style.css` has to equal `DESKTOP` in
   `shots.py`, or the pictures show their edges.
 - `layouts/_partials/contacts.html` is a Contact menu that copies, for the eight
