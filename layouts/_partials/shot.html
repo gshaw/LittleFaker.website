@@ -1,0 +1,4 @@
+{{- /* The shots are 2x. */}}
+{{- $file := printf "/screenshots/%s%s.webp" .name (cond (eq site.Language.Lang "en") "" (printf ".%s" site.Language.Lang)) }}
+{{- $size := images.Config (printf "/static%s" $file) }}
+<img src="{{ $file }}" width="{{ div $size.Width 2 }}" height="{{ div $size.Height 2 }}" alt="{{ T (printf "%sAlt" .name) }}"{{ if .lazy }} loading="lazy"{{ end }}>

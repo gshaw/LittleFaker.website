@@ -2,7 +2,7 @@
 
 [https://littlefaker.gshaw.ca](https://littlefaker.gshaw.ca)
 
-<img alt="Little Faker's menu with Contact open" src="static/screenshots/contact.jpg" width="400">
+<img alt="Little Faker's menu with Contact open" src="static/screenshots/contact.webp" width="400">
 
 ## Develop
 
@@ -19,4 +19,3 @@ Deploy with `mise run deploy`. It runs dotfiles' `site deploy`, which refuses un
 - DNS: [Cloudflare DNS](https://www.cloudflare.com/dns/)
 - Hosting: [Cloudflare Workers](https://workers.cloudflare.com), static assets, built by Workers Builds
 - Build System: [Hugo](https://gohugo.io)
-- CSS: [Pico.css](https://picocss.com)

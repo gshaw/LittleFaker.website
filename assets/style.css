@@ -1,0 +1,155 @@
+/* The colors are the app's own screenshots': the purple desktop, the menu,
+   its blue highlight a shade darker so white text reads on it. */
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --band: #f1f0fa;
+  --text: #1e1d2b;
+  --soft: #585768;
+  --rule: #d9d8ea;
+  --accent: #6867af;
+  --desktop: #6867af;
+  --menu: #bdbcff;
+  --pick: #006fe6;
+  --star: #c27700;
+  --shadow: 0 24px 48px rgba(30, 29, 60, .25);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16151f;
+    --band: #201f2e;
+    --text: #f1f0f8;
+    --soft: #b4b2c6;
+    --rule: #3a394f;
+    --accent: #a9a8f0;
+    --star: #f5b33c;
+    --shadow: 0 24px 60px rgba(0, 0, 0, .6);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.55 -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif; hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+/* Safari 26 and later colors its top bar from the body, not theme-color. */
+.home { background: var(--desktop); }
+.home > :is(main, footer) { display: flow-root; background: var(--bg); }
+:lang(en) body { hyphens: manual; }
+img { max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 3px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+:is(.home .top, .hero) :is(a, summary):focus-visible { outline-color: #fff; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; }
+h1 { font-size: clamp(2.4rem, 6vw, 3.7rem); font-weight: 800; letter-spacing: -.025em; margin: 0 0 .35em; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 800; letter-spacing: -.02em; margin: 0 0 .5em; }
+h3 { font-size: 1.15rem; margin: 0 0 .3em; }
+:is(:lang(ja), :lang(zh)) :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.28; }
+/* Break between phrases where the browser can, and never before a small kana or closing mark. */
+:is(:lang(ja), :lang(zh)) body { line-break: strict; }
+:is(:lang(ja), :lang(zh)) :is(h1, h2, h3, .lead, .small, figcaption, .points p) { word-break: auto-phrase; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.lead { font-size: 1.25rem; }
+.small { font-size: .9rem; }
+
+.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+.home .top { color: #fff; }
+.brand { flex: none; display: flex; align-items: center; gap: 12px; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+
+.languages { position: relative; font-size: .95rem; }
+.languages summary { display: flex; align-items: center; gap: 6px; padding: 7px 14px; border: 1px solid var(--rule); border-radius: 999px; cursor: pointer; list-style: none; white-space: nowrap; user-select: none; }
+.home .languages summary { border-color: rgba(255, 255, 255, .45); }
+.languages summary::-webkit-details-marker { display: none; }
+.languages summary::after { content: ""; width: 7px; height: 7px; margin-left: 3px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-2px) rotate(45deg); }
+.languages[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.languages ul { position: absolute; z-index: 2; right: 0; top: calc(100% + 8px); width: max-content; min-width: 100%; margin: 0; padding: 8px; list-style: none; background: var(--bg); color: var(--text); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow); }
+.languages a { display: block; padding: 8px 12px; border-radius: 10px; text-decoration: none; }
+.languages a:hover, .languages a[aria-current] { background: var(--band); }
+.languages a[aria-current] { font-weight: 700; }
+
+/* The hero is the Mac's desktop. The screenshot has the same wallpaper, so its menu hangs in the page. */
+.hero { background: var(--desktop); color: #fff; }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; padding-top: 8px; padding-bottom: 56px; }
+.hero .wrap > img { display: block; justify-self: end; width: auto; max-height: 640px; }
+.hero .lead { max-width: 30ch; margin: 0 0 1.2em; }
+.pitch .small { margin: 1em 0 0; }
+.badge { display: inline-block; line-height: 0; border-radius: 9px; }
+.badge img { width: auto; height: 54px; }
+
+.feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; padding-top: 96px; }
+.flip { grid-template-columns: 1fr 1.1fr; }
+.feature p { max-width: 46ch; color: var(--soft); }
+.feature strong { color: var(--text); }
+.desktop { display: grid; place-items: center; padding: 28px; background: var(--desktop); border-radius: 22px; overflow: hidden; }
+.desktop img { display: block; }
+/* A menu bar runs along the top of its screen. */
+.corner { padding: 0 0 20px 20px; justify-items: end; }
+
+.contacts { min-height: 600px; position: relative; }
+.menu { width: min(100%, 330px); padding: 8px; background: var(--menu); border-radius: 16px; box-shadow: 0 0 0 1px rgba(30, 29, 60, .35), 0 12px 32px rgba(30, 29, 60, .35); }
+.menu button { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; width: 100%; padding: 5px 12px; border: 0; border-radius: 8px; background: none; color: #1e1d2b; font: inherit; font-size: .95rem; line-height: 1.3; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.menu b { font-weight: 500; }
+.menu span { grid-column: 1 / -1; color: #4b4a70; font-size: .84rem; white-space: pre-line; overflow-wrap: anywhere; }
+.menu hr { margin: 6px 12px; border: 0; border-top: 1px solid rgba(30, 29, 60, .18); }
+.menu button:focus-visible { outline: 3px solid #1e1d2b; }
+.menu button[data-copied] { background: var(--pick); color: #fff; }
+.menu button[data-copied] span { color: #fff; }
+.menu button[data-copied]::after { content: attr(data-copied); grid-area: 1 / 2; font-weight: 600; }
+@media (hover: hover) {
+  .menu button:hover { background: var(--pick); color: #fff; }
+  .menu button:hover span { color: #fff; }
+}
+.status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.1em; font-size: .95rem; font-weight: 700; }
+.pills label { position: relative; }
+.pills input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pills input + span { display: block; padding: .32em .8em; border: 1.5px solid var(--rule); border-radius: 999px; white-space: nowrap; }
+.pills input:hover + span { border-color: var(--soft); }
+.pills input:checked + span { background: var(--desktop); border-color: var(--desktop); color: #fff; }
+.pills input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (scripting: none) {
+  .pills, .try { display: none; }
+  .menu { pointer-events: none; }
+}
+
+.reviews { padding-top: 96px; }
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.quotes figure { display: flex; flex-direction: column; margin: 0; padding: 22px 24px; background: var(--band); border-radius: 18px; }
+.stars { color: var(--star); font-size: 1.15rem; line-height: 1; letter-spacing: .1em; }
+.quotes blockquote { flex: 1; margin: .6em 0 .7em; font-size: 1.15rem; font-weight: 600; line-height: 1.4; }
+.quotes blockquote p { margin: 0; }
+.quotes figcaption { font-size: .9rem; color: var(--soft); }
+
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 32px; padding-top: 96px; }
+.points p { margin: 0; font-size: 1rem; color: var(--soft); }
+
+.price { margin-top: 96px; padding: 72px 0; background: var(--band); text-align: center; }
+.price .lead { max-width: 40ch; margin: 0 auto 1.4em; text-wrap: balance; }
+@media (prefers-color-scheme: dark) {
+  .price .badge { box-shadow: 0 0 0 1px var(--rule); }
+}
+
+.prose { max-width: 720px; margin: 0 auto; padding: 24px 24px 72px; overflow-wrap: break-word; }
+.prose h1 { font-size: clamp(2rem, 5vw, 2.6rem); margin: .4em 0 .6em; }
+.prose h2 { font-size: 1.35rem; letter-spacing: -.01em; margin: 1.9em 0 .6em; }
+.prose ol { padding-left: 1.4em; }
+.prose li { margin: 0 0 1em; }
+
+body > footer { padding: 32px 24px 40px; border-top: 1px solid var(--rule); text-align: center; font-size: .92rem; color: var(--soft); }
+body > footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; color: var(--text); }
+body > footer p { margin: .8em 0 0; }
+
+@media (max-width: 760px) {
+  .languages summary { padding: 7px 12px; font-size: .9rem; }
+  .hero .wrap, .feature { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .hero .wrap { padding-top: 16px; padding-bottom: 40px; }
+  .hero .wrap > img { justify-self: center; max-height: none; }
+  .feature { padding-top: 64px; }
+  .feature > .desktop { order: 2; }
+  .contacts { min-height: 560px; padding: 24px 16px; }
+  /* Bigger than the screen, so its text can be read: the open submenu, and the menu cut off at the right. */
+  .corner { padding: 0; justify-items: start; }
+  .corner img { width: 136%; max-width: none; }
+  .desktop:has(> img[src*="settings"]) { padding: 0; }
+  .reviews, .points { padding-top: 64px; }
+  .price { margin-top: 64px; padding: 56px 0; }
+}

@@ -1,0 +1,444 @@
+{
+ "people": [
+  {
+   "locale": "en_US",
+   "cards": [
+    {
+     "name": "Kent Brewer",
+     "company": "Garner Inc.",
+     "jobTitle": "Medical Laboratory Technician",
+     "birthdate": "8/26/1958",
+     "address": "71 E Maple Street\nColumbus GA 31906",
+     "phone": "(762) 555-0136",
+     "email": "kent.brewer@example.com",
+     "username": "kent_brewer_5965"
+    },
+    {
+     "name": "Sydney Khan",
+     "company": "Lloyd Concrete",
+     "jobTitle": "Pipefitter",
+     "birthdate": "12/14/1993",
+     "address": "25 S Market Street\nAnchorage AK 99519",
+     "phone": "907-555-0184",
+     "email": "sydneykhan1@example.net",
+     "username": "sydney_khan"
+    },
+    {
+     "name": "Rafael Solis",
+     "company": "Bauer-Blevins",
+     "jobTitle": "Communications Manager",
+     "birthdate": "8/1/1983",
+     "address": "3 W Church Street\nProvo UT 84604",
+     "phone": "435-555-0175",
+     "email": "rafael.solis@example.com",
+     "username": "rafael_solis"
+    },
+    {
+     "name": "Ashton Peterson",
+     "company": "Torres Animal Hospital",
+     "jobTitle": "Emergency Medical Technician",
+     "birthdate": "3/30/1997",
+     "address": "29 Ferry Road\nStockton CA 95212",
+     "phone": "(279) 555-0139",
+     "email": "apeterson@example.com",
+     "username": "ashton_peterson_1460"
+    },
+    {
+     "name": "Brandi Clarke",
+     "company": "Schroeder Auto Body LLC",
+     "jobTitle": "Housekeeping Supervisor",
+     "birthdate": "9/29/2005",
+     "address": "5539 S 7th Street\nColumbus GA 31906",
+     "phone": "912-555-0191",
+     "email": "brandi.clarke@example.org",
+     "username": "brandi_clarke"
+    }
+   ]
+  },
+  {
+   "locale": "en_CA",
+   "cards": [
+    {
+     "name": "Claude Lynch",
+     "company": "Brennan-Monroe",
+     "jobTitle": "Makeup Artist",
+     "birthdate": "1968-06-27",
+     "address": "699 Birch Street\nWest Vancouver BC V7W 4W4",
+     "phone": "604 555-0151",
+     "email": "clynch@example.com",
+     "username": "claude_lynch_5979"
+    },
+    {
+     "name": "Nathan Davidson",
+     "company": "Hartman Inc.",
+     "jobTitle": "Airline Pilot",
+     "birthdate": "1958-01-03",
+     "address": "381 Mary Street\nDawson YT Y0B 9G3",
+     "phone": "(867) 555-0149",
+     "email": "ndavidson@example.net",
+     "username": "nathan_davidson"
+    },
+    {
+     "name": "Gerald Ward",
+     "company": "Knight Group",
+     "jobTitle": "Assembler",
+     "birthdate": "1969-02-09",
+     "address": "163 Harbour Street\nHarbour Grace NL A0A 9B9",
+     "phone": "879-555-0142",
+     "email": "gerald.ward@example.org",
+     "username": "gerald_ward_5131"
+    },
+    {
+     "name": "Malcolm Harding",
+     "company": "Gauthier Inc.",
+     "jobTitle": "Chemical Engineer",
+     "birthdate": "2003-03-12",
+     "address": "7301 King Street West\nFort Saint James BC V0J 3G1",
+     "phone": "(236) 555-0186",
+     "email": "mharding@example.com",
+     "username": "malcolm_harding"
+    },
+    {
+     "name": "Jody Ray",
+     "company": "Harrison Veterinary Clinic",
+     "jobTitle": "Video Editor",
+     "birthdate": "1949-05-11",
+     "address": "56 St. Clair Avenue\nPenticton BC V2A 7N0",
+     "phone": "672-555-0167",
+     "email": "jodyray60@example.net",
+     "username": "jody_ray"
+    }
+   ]
+  },
+  {
+   "locale": "en_GB",
+   "cards": [
+    {
+     "name": "Jessica Rigby",
+     "company": "Gibson Opticians Ltd",
+     "jobTitle": "Senior Scientist",
+     "birthdate": "30/11/1996",
+     "address": "8 High Road\nSouthampton\nSO16 3NT",
+     "phone": "07700 900650",
+     "email": "jrigby@example.net",
+     "username": "jessica_rigby"
+    },
+    {
+     "name": "Miles Cox",
+     "company": "Bourne Ltd",
+     "jobTitle": "Insurance Broker",
+     "birthdate": "13/06/1955",
+     "address": "86 St Andrew’s Road\nAberdeen\nAB12 3ZS",
+     "phone": "07700 900024",
+     "email": "mcox@example.net",
+     "username": "miles_cox"
+    },
+    {
+     "name": "Drew Wilson",
+     "company": "Hudson Agricultural Contractors",
+     "jobTitle": "Postdoctoral Researcher",
+     "birthdate": "03/08/1984",
+     "address": "3 Brook Lane\nIpswich\nIP2 0ZH",
+     "phone": "07700 900580",
+     "email": "drewwilson8@example.net",
+     "username": "drew_wilson"
+    },
+    {
+     "name": "Janet Sharp",
+     "company": "Nuttall Group",
+     "jobTitle": "Night Porter",
+     "birthdate": "15/01/1985",
+     "address": "31 Broad Lane\nSalisbury\nSP1 5XJ",
+     "phone": "07700 900992",
+     "email": "janetsharp42@example.com",
+     "username": "janet_sharp"
+    },
+    {
+     "name": "Alison Little",
+     "company": "Milne Decorators",
+     "jobTitle": "Drill Operator",
+     "birthdate": "01/02/1968",
+     "address": "4 Charles Street\nReading\nRG31 1GE",
+     "phone": "0118 496 0266",
+     "email": "alittle@example.org",
+     "username": "alison_little_1055"
+    }
+   ]
+  },
+  {
+   "locale": "en_AU",
+   "cards": [
+    {
+     "name": "Kieran Hargreaves",
+     "company": "Pugh Pty Ltd",
+     "jobTitle": "Engineering Technician",
+     "birthdate": "24/8/1952",
+     "address": "45 Wills Street\nWollongong NSW 2500",
+     "phone": "(02) 5550 0498",
+     "email": "kieran.hargreaves@example.org",
+     "username": "kieran_hargreaves_3072"
+    },
+    {
+     "name": "Amelia Arnold",
+     "company": "Sutherland Pty Ltd",
+     "jobTitle": "Journalist",
+     "birthdate": "30/10/1999",
+     "address": "36 Short Street\nFitzroy VIC 3065",
+     "phone": "(03) 7010 9307",
+     "email": "aarnold@example.net",
+     "username": "amelia_arnold"
+    },
+    {
+     "name": "Maxine Townsend",
+     "company": "Lawton Pastoral",
+     "jobTitle": "Art Director",
+     "birthdate": "23/10/1993",
+     "address": "9/86 King Street\nChermside QLD 4032",
+     "phone": "(07) 7010 5421",
+     "email": "mtownsend@example.net",
+     "username": "maxine_townsend"
+    },
+    {
+     "name": "Lee Savage",
+     "company": "Rowley Financial Planning",
+     "jobTitle": "Warehouse Manager",
+     "birthdate": "6/9/1971",
+     "address": "2/73 Stringybark Close\nHornsby NSW 2077",
+     "phone": "(02) 7010 4721",
+     "email": "lsavage@example.org",
+     "username": "lee_savage"
+    },
+    {
+     "name": "Brendon Hills",
+     "company": "Marino & Rice",
+     "jobTitle": "Kitchen Hand",
+     "birthdate": "3/1/1954",
+     "address": "81 Albert Street\nCairns QLD 4870",
+     "phone": "(07) 5550 3048",
+     "email": "bhills@example.org",
+     "username": "brendon_hills"
+    }
+   ]
+  },
+  {
+   "locale": "de",
+   "cards": [
+    {
+     "name": "Verena König",
+     "company": "Schilling & Schmid",
+     "jobTitle": "Assistentin der Geschäftsführung",
+     "birthdate": "3.10.1963",
+     "address": "Birkenbergstraße 5\n41088 Mönchengladbach",
+     "phone": "0176 04069072",
+     "email": "verenakonig46@example.net",
+     "username": "verena_konig_2695"
+    },
+    {
+     "name": "Herbert Graf",
+     "company": "John und Söhne",
+     "jobTitle": "Optometrist",
+     "birthdate": "15.1.1983",
+     "address": "Bismarckstraße 8\n67551 Worms",
+     "phone": "0171 3920025",
+     "email": "hgraf@example.net",
+     "username": "herbert_graf"
+    },
+    {
+     "name": "Harald Heinemann",
+     "company": "Schrader Entsorgung",
+     "jobTitle": "Content Manager",
+     "birthdate": "15.11.1990",
+     "address": "Distelkamp 9a\n46286 Dorsten",
+     "phone": "0171 3920002",
+     "email": "haraldheinemann98@example.com",
+     "username": "harald_heinemann_9232"
+    },
+    {
+     "name": "Dr. Iris Wegner",
+     "company": "Peters Verpackungen GmbH",
+     "jobTitle": "Bühnenbildnerin",
+     "birthdate": "8.8.1966",
+     "address": "Theodorstraße 79\n88213 Ravensburg",
+     "phone": "0171 3920087",
+     "email": "iwegner@example.org",
+     "username": "iris_wegner_3840"
+    },
+    {
+     "name": "Sophie Richter",
+     "company": "Bayer Getränke GmbH",
+     "jobTitle": "Sachbearbeiterin Bürgerbüro",
+     "birthdate": "24.4.2002",
+     "address": "Pestalozzistraße 76\n41748 Viersen",
+     "phone": "0176 04069014",
+     "email": "sophierichter90@example.org",
+     "username": "sophie_richter_1919"
+    }
+   ]
+  },
+  {
+   "locale": "fr",
+   "cards": [
+    {
+     "name": "Cyril Payen",
+     "company": "Hubert SARL",
+     "jobTitle": "Chargé de marketing digital",
+     "birthdate": "14/03/1974",
+     "address": "660 rue des Carrières\n89290 Auxerre",
+     "phone": "03 53 01 96 44",
+     "email": "cyril.payen@example.com",
+     "username": "cyril_payen"
+    },
+    {
+     "name": "Marie-Jeanne Rouxel",
+     "company": "Delattre SAS",
+     "jobTitle": "Agente d’accueil",
+     "birthdate": "28/09/1967",
+     "address": "6 rue du Puits\n92160 Antony",
+     "phone": "01 99 00 44 75",
+     "email": "mariejeanne.rouxel@example.net",
+     "username": "mariejeanne_rouxel_1497"
+    },
+    {
+     "name": "Louise Constantin",
+     "company": "Capelle Frères",
+     "jobTitle": "Directrice des systèmes d’information",
+     "birthdate": "07/03/1998",
+     "address": "81 bis place de la Mairie\n13400 Aubagne",
+     "phone": "04 65 71 46 83",
+     "email": "louise.constantin@example.com",
+     "username": "louise_constantin_8018"
+    },
+    {
+     "name": "Gwenaëlle Jaouen",
+     "company": "Baudet et Fils",
+     "jobTitle": "Frigoriste",
+     "birthdate": "09/07/2004",
+     "address": "17 chemin des Prés\n92200 Neuilly-sur-Seine",
+     "phone": "01 99 00 12 63",
+     "email": "gwenaellejaouen91@example.com",
+     "username": "gwenaelle_jaouen"
+    },
+    {
+     "name": "Simone Sarrazin",
+     "company": "Leclerc et Lecerf",
+     "jobTitle": "Décoratrice d’intérieur",
+     "birthdate": "16/07/1986",
+     "address": "8 impasse des Bleuets\n64100 Bayonne",
+     "phone": "05 36 49 71 78",
+     "email": "ssarrazin@example.com",
+     "username": "simone_sarrazin"
+    }
+   ]
+  },
+  {
+   "locale": "ja",
+   "cards": [
+    {
+     "name": "前田　悠",
+     "company": "有限会社本多",
+     "jobTitle": "設備点検員",
+     "birthdate": "1980/8/24",
+     "address": "〒463-0058\n愛知県名古屋市守山区\n豊田6-8-1",
+     "phone": "052-270-1835",
+     "email": "yuu.maeda@example.net",
+     "username": "yuu_maeda"
+    },
+    {
+     "name": "宮崎　恵子",
+     "company": "山岡株式会社",
+     "jobTitle": "板金工",
+     "birthdate": "2002/10/1",
+     "address": "〒421-3214\n静岡県静岡市清水区\n西原7丁目22番4号",
+     "phone": "070-9884-5733",
+     "email": "kmiyazaki@example.org",
+     "username": "keiko_miyazaki"
+    },
+    {
+     "name": "杉山　智也",
+     "company": "株式会社片山クリーニング",
+     "jobTitle": "ビル管理人",
+     "birthdate": "1970/1/20",
+     "address": "〒859-4818\n長崎県平戸市\n中里3-7-6",
+     "phone": "070-9925-3697",
+     "email": "tomoyasugiyama60@example.org",
+     "username": "tomoya_sugiyama"
+    },
+    {
+     "name": "岡村　翔平",
+     "company": "株式会社倉田",
+     "jobTitle": "ピッキングスタッフ",
+     "birthdate": "1989/11/13",
+     "address": "〒732-0049\n広島県広島市東区\n平田3-40-2",
+     "phone": "070-9872-5347",
+     "email": "shouheiokamura46@example.org",
+     "username": "shouhei_okamura"
+    },
+    {
+     "name": "川島　琴音",
+     "company": "有限会社原",
+     "jobTitle": "データ入力オペレーター",
+     "birthdate": "1992/5/23",
+     "address": "〒387-0021\n長野県千曲市\n緑が丘7丁目7番9号",
+     "phone": "070-9981-3815",
+     "email": "kotonekawashima47@example.org",
+     "username": "kotone_kawashima"
+    }
+   ]
+  },
+  {
+   "locale": "zh-Hans",
+   "cards": [
+    {
+     "name": "樊颖",
+     "company": "西安宏盛食品有限公司",
+     "jobTitle": "合伙人律师",
+     "birthdate": "1969/11/19",
+     "address": "辽宁省阜新市清河门区\n西门街39号\n123048",
+     "phone": "0418-05415592",
+     "email": "yfan@example.net",
+     "username": "ying_fan"
+    },
+    {
+     "name": "王宇轩",
+     "company": "沈阳天泽物业管理股份有限公司",
+     "jobTitle": "眼镜店店长",
+     "birthdate": "1967/9/1",
+     "address": "河北省承德市鹰手营子矿区\n蓝天街889号3栋1603室\n067050",
+     "phone": "0314-07799532",
+     "email": "yuxuanwang88@example.com",
+     "username": "yuxuan_wang"
+    },
+    {
+     "name": "刘建华",
+     "company": "呼和浩特丰源食品有限公司",
+     "jobTitle": "出纳",
+     "birthdate": "1951/10/30",
+     "address": "辽宁省辽阳市宏伟区\n东方大道8号\n111046",
+     "phone": "0419-08626598",
+     "email": "jliu@example.com",
+     "username": "jianhua_liu"
+    },
+    {
+     "name": "刘玉兰",
+     "company": "腾跃电力（南京）有限公司",
+     "jobTitle": "足疗师",
+     "birthdate": "2001/10/9",
+     "address": "辽宁省本溪市溪湖区\n东大街3号\n117094",
+     "phone": "0414-04773716",
+     "email": "yliu@example.com",
+     "username": "yulan_liu"
+    },
+    {
+     "name": "程梦洁",
+     "company": "广州同盛建设集团有限公司",
+     "jobTitle": "建筑师",
+     "birthdate": "2006/6/16",
+     "address": "河南省漯河市郾城区\n南京路32号\n462333",
+     "phone": "0395-05090078",
+     "email": "mcheng@example.net",
+     "username": "mengjie_cheng"
+    }
+   ]
+  }
+ ]
+}

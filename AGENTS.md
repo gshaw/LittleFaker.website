@@ -15,7 +15,8 @@ gshaw.ca/littlefaker/, which redirects here.
 **The repo and the site are both public.** Anything committed here is published.
 
 Keep it minimal. Don't add a theme, Hugo modules, pages or build steps unless asked. Every
-template is in `layouts/`. Pico is the only styling, plus the screenshot's lines in `head.html`.
+template is in `layouts/`, all the styling is `assets/style.css`, and the only script is
+`assets/contacts.js`.
 
 ## Commands
 
@@ -64,20 +65,28 @@ SPF, DKIM, DMARC or `apple-domain` records.
 ## Layout
 
 - `hugo.toml` holds the site name, description, icon, Open Graph image, copyright start
-  year and author. The layout reads them; don't hard-code them in HTML.
+  year, author and App Store link. The layout reads them; don't hard-code them in HTML.
 - `layouts/baseof.html` is the page shell. `layouts/_partials/head.html` has the meta and
-  Open Graph tags and the screenshot's style; a page can override the description
+  Open Graph tags; a page can override the description
   with `description:` and the preview image with `ogimage:` in front matter.
-- `content/`: `_index.md` (the home page), `support.md`, `privacy.md`, `404.md`, each
+- `layouts/home.html` is the home page, and its words are in `i18n/<lang>.toml`.
+  `content/_index.md` holds only the title and the reviews.
+- `content/`: `_index.md`, `support.md`, `privacy.md`, `404.md`, each
   also as `<page>.de.md`, `.fr.md`, `.ja.md` and `.zh-hans.md`.
-- The home page shows one screenshot, Contact, as `<figure class="shot">`, in the page's
-  language. On a phone, CSS crops off the mostly empty left side.
+- The look is a sibling of aedsim.com and tideturn.app: a hero in the app's own
+  color, features beside pictures, one thing to play with, reviews, points, a closing band.
+  Here the hero is the purple desktop of the screenshots. `--desktop` in `style.css` has to equal `DESKTOP` in
+  `shots.py`, or the pictures show their edges.
+- `layouts/_partials/contacts.html` is a Contact menu that copies, for the eight
+  countries, with `assets/contacts.js`. It works as the app does: the same row twice brings
+  someone new. `data/contacts.json` is FakeKit 1.2's own output, picked by hand so nobody
+  is odd. Never write a person or a phone number by hand: FakeKit's numbers can't ring anyone.
 - `static/` is published as it is: the icon (rendered from the app's `AppIcon.icon` with
-  Icon Composer's `ictool`), the QR code, `og.jpg`, `pico.min.css` (Pico 1.5, copied in)
-  and `screenshots/`.
-- `scripts/shots.py` crops `static/screenshots/` and the `og` images from each language's
-  App Store screenshots in the LittleFaker repo, with wallpaper added past the right edge so the
-  rounded corners don't clip the menu bar.
+  Icon Composer's `ictool`), the QR code, `og.jpg`, Apple's Mac App Store badges and
+  `screenshots/`.
+- `scripts/shots.py` crops `static/screenshots/` (Contact, Sentences and Settings) and the
+  `og` images from each language's App Store screenshots in the LittleFaker repo, at the
+  release tag in `REF`.
 - `public/` is build output and `tmp/` is scratch; both are gitignored.
 
 ## Languages

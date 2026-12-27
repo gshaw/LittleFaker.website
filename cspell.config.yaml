@@ -9,6 +9,8 @@ ignorePaths:
   - "resources"
   - "tmp"
   - "static"
+  # Names and addresses FakeKit made, in five languages.
+  - "data/contacts.json"
   # English only: the other languages are checked by reading them.
   - "content/**/*.{de,fr,ja,zh-hans}.md"
   - "i18n/{de,fr,ja,zh-hans}.toml"
@@ -17,4 +19,3 @@ words:
   - gshaw
   - littlefaker
   - ogimage # front matter key for the Open Graph image
-  - pico

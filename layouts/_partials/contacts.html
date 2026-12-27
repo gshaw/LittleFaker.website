@@ -1,0 +1,31 @@
+{{- /* cspell:ignore jsonify */}}
+{{- /* Without script it shows one person from the page's own country. */}}
+{{- $locale := index (dict "en" "en_US" "de" "de" "fr" "fr" "ja" "ja" "zh-hans" "zh-Hans") site.Language.Lang }}
+{{- $people := hugo.Data.contacts.people }}
+<div>
+  <h2 id="countries">{{ T "contactTitle" }}</h2>
+  <div class="pills" role="radiogroup" aria-labelledby="countries">
+    {{- range $people }}
+    <label><input type="radio" name="country" value="{{ .locale }}" autocomplete="off"{{ if eq .locale $locale }} checked{{ end }}><span>{{ T (printf "country%s" (strings.TrimPrefix "en_" .locale | strings.ReplaceRE "^zh.*" "CN" | upper)) }}</span></label>
+    {{- end }}
+  </div>
+  <p>{{ T "contactText" }}</p>
+  <p>{{ T "contactPhones" }}</p>
+  <p class="try"><strong>{{ T "contactTry" }}</strong></p>
+</div>
+<div class="desktop contacts">
+  <div class="menu" data-copied="{{ T "copied" }}">
+    {{- range where $people "locale" $locale }}
+    {{- $card := index .cards 0 }}
+    {{- range slice "name" "company" "jobTitle" "birthdate" "-" "address" "phone" "-" "email" "username" }}
+    {{- if eq . "-" }}
+    <hr>
+    {{- else }}
+    <button type="button" data-key="{{ . }}"><b>{{ T . }}</b><span lang="{{ replace $locale "_" "-" }}" translate="no">{{ index $card . }}</span></button>
+    {{- end }}
+    {{- end }}
+    {{- end }}
+  </div>
+  <p class="status" role="status"></p>
+</div>
+<script type="application/json" id="people">{{ $people | jsonify | safeJS }}</script>
